@@ -18,7 +18,6 @@ The last section shows an updated list of exceptions between regular LabVIEW beh
 
 ### Front Panel Controls
 
-- Improvement on Update Rate of Front Panel Controls
 - Array Controls
 - File I/O Controls
 - Radio and Checkbox Conrols
