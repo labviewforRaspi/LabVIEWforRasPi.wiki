@@ -60,3 +60,4 @@ The last section shows an updated list of exceptions between regular LabVIEW beh
 - Cluster data types not supported in primitives
 - Single threaded (multithreading target Beta 2)
 - Sliders do not show the scale
+- Fonts fixed (font support target Beta 3)
