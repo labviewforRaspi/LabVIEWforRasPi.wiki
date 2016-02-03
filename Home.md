@@ -57,3 +57,6 @@ The last section shows an updated list of exceptions between regular LabVIEW beh
 
 - Case Structure output terminal marked to "Use Default if not Wired"
 - Shift Registers on While Loop Generate Run-time error
+- Cluster data types not supported in primitives
+- Single threaded (multithreading target Beta 2)
+- Sliders do not show the scale
