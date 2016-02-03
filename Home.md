@@ -6,7 +6,7 @@ The second section shows a list of functions/controls that are currently not inc
 
 The last section shows an updated list of exceptions between regular LabVIEW behavior and how the Raspberry Pi Compatible Compiler for LabVIEW behaves when a VI is compiled down to the RasPi target.
 
-## Functions Not Present on Beta 1 Release that Will Make to Beta 2
+## Functions Not Present on Current Beta Release that Will Make to Next Beta Release
 
 ### Block Diagram Functions
 
