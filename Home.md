@@ -14,9 +14,11 @@ The last section shows an updated list of exceptions between regular LabVIEW beh
 - File I/O Primitives
 - Local and Global Variables
 - Loop Shift Registers
+- Comparison Select
 
 ### Front Panel Controls
 
+- Improvement on Update Rate of Front Panel Controls
 - Array Controls
 - File I/O Controls
 - Radio and Checkbox Conrols
