@@ -12,14 +12,15 @@ The last section shows an updated list of exceptions between regular LabVIEW beh
 
 - String to Path Primitives
 - File I/O Primitives
-- Local and Global Variables
+- Local Variables
+- Global Variables
 - Loop Shift Registers
-- Comparison Select
+- Parallel Loops
 
 ### Front Panel Controls
 
 - Array Controls
-- File I/O Controls
+- Path Controls
 - Radio and Checkbox Conrols
 - Free Labels
 
@@ -27,8 +28,12 @@ The last section shows an updated list of exceptions between regular LabVIEW beh
 
 ### Block Diagram Functions
 
+- String to Path Primitives
+- File I/O Primitives
 - Local Variables
 - Global Variables
+- Loop Shift Registers
+- Parallel Loops
 - Clusters
 - File I/O Functions
 - Queues
@@ -41,6 +46,7 @@ The last section shows an updated list of exceptions between regular LabVIEW beh
 
 ### Front Panel Controls
 
+- Array Controls
 - Path Controls
 - Cluster Controls
 - Radio and Checkbox Controls
