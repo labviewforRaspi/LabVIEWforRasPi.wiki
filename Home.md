@@ -43,6 +43,7 @@ The last section shows an updated list of exceptions between regular LabVIEW beh
 - subVIs
 - Value Change Event Structure
 - Diagram Disable
+- Serial functions
 
 ### Front Panel Controls
 
