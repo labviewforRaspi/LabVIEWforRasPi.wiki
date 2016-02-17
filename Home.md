@@ -27,6 +27,7 @@ The last section shows an updated list of exceptions between regular LabVIEW beh
 - Clusters
 - Local Variables
 - Parallel Loops
+- String to Path Array
 
 ### Front Panel Controls
 
@@ -74,3 +75,5 @@ This section shows the functionality that will not be included in a Beta release
 - Sliders do not show the scale
 - Fonts fixed (font support target Beta 3)
 - Currently not supporting non-english versions of LabVIEW
+- Loops with input indexing currently not supported
+- Time Stamp Front Panel control currently not supported
