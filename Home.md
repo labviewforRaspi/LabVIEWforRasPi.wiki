@@ -24,27 +24,28 @@ The last section shows an updated list of exceptions between regular LabVIEW beh
 
 ### Block Diagram Functions
 
-- Clusters
-- Local Variables
-- Parallel Loops
+- Flat Clusters
 - String to Path Array
 
 ### Front Panel Controls
 
-- Cluster Controls
+- Flat Cluster Controls
 - Progress Bar Controls
 
 ## Beta 4 Release
 
 ### Block Diagram Functions
 
+- Nested Data Structure: Nested Clusters, Array of Clusters; Cluster of Arrays; etc
+- Local Variables
+- Parallel Loops
 - Queues
 - Serial VIs
 - Diagram Disable
 
 ### Front Panel Controls
 
-- TBD
+- Nested Clusters
 
 
 ## Functions Not Present on Beta Release that Will Make to Version 1.0
@@ -77,3 +78,4 @@ This section shows the functionality that will not be included in a Beta release
 - Currently not supporting non-english versions of LabVIEW
 - Loops with input indexing currently not supported
 - Time Stamp Front Panel control currently not supported
+- Case Statements don't work with Error Cluster wired to the Case Selector
