@@ -79,3 +79,4 @@ This section shows the functionality that will not be included in a Beta release
 - Loops with input indexing currently not supported
 - Time Stamp Front Panel control currently not supported
 - Case Statements don't work with Error Cluster wired to the Case Selector
+- If deployed Cluster on a VI Front Panel is cuttoff, make sure to turn Autosizing off on the source VI Cluster Control
