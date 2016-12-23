@@ -96,6 +96,22 @@ Supported Functions Version 1.0
         - Std Deviation and Variance
         - Median
         - RMS
+    - Trigonometric Functions
+        - Sine
+        - Cosine
+        - Tangent
+        - Arcsine
+        - Arccosine
+        - Arctangent
+        - Arctangent2
+        - Secant
+        - Arcsecant
+        - Cosecant
+        - Arccosecant
+        - Cotangent
+        - Arccotangent
+        - Sinc
+        - Sine and cosine
 - Queue Functions
     - Obtain Queue
     - Enqueue Element
@@ -192,7 +208,73 @@ Supported Functions Version 1.0
         - List Folder
         - Refnum To Path
         - Path Type
-
+- Synchronization
+    - First Call?
+- Timing
+    - Tick Count
+    - Wait
+    - Wait Until Next Ms Multiple
+    - Get Date Time String
+    - Format Date Time String
+    - Seconds To Date Time
+- VISA Functions
+    - Configure Serial Port
+    - VISA Read
+    - VISA Write
+    - VISA Close
+    - VISA Serial Break
+- Raspberry Pi API Functions
+    - GPIO Functions
+        - Add Event Detect
+        - Configure Channel
+        - Configure Channels
+        - Event Detected
+        - Get Pin Numbering
+        - Read Channel
+        - Remove Event Detect
+        - Set Pin Numbering
+        - Wait For Edge Single
+        - Wait For Edge Multiple
+        - Write Channel
+        - Write Channels Multiple
+        - Write Channels Single
+        - Configure PWM
+        - Start PWM
+        - Stop PWM
+        - Change Frequency
+        - Change Duty Cycle
+    - I2C Functions
+        - I2C Open
+        - I2C Close
+        - I2C Busses
+        - I2C Detect
+        - I2C Read Block Data
+        - I2C Read Byte
+        - I2C Read Byte Data
+        - I2C Read Word Data
+        - I2C Write Byte
+        - I2C Write Block Data
+        - I2C Write Byte Data
+        - I2C Write Word Data
+        - I2C Write Quick
+    - SPI Functions
+        - SPI Open
+        - SPI Close
+        - SPI Get Chip Select Active State
+        - SPI Get Max Speed
+        - SPI Get Mode
+        - SPI Get Three Wire
+        - SPI Read Bytes
+        - SPI Set Chip Select Active State
+        - SPI Set Max Speed
+        - SPI Set Mode
+        - SPI Set Three Wire
+        - SPI Transaction
+        - SPI Transaction2
+        - SPI Write Bytes
+    - Console Functions
+        - Console Print
+        - Console Input
 
 ### Front Panel Controls
 
