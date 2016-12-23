@@ -67,10 +67,11 @@ This will open the Raspberry Pi Software Configuration Tool. Select option 1. Ex
 
 You will see two VI Package Manager (VIPM) files on the same Code section of this repository where you downloaded the Raspberry Pi image. One with a Home suffix and the other with a Standard suffix; the former includes is the Home edition and the latter the Standard Edition. The two editions have no functionality differences, however, the Compiler License Agreement states the Home edition is to be used only for Home/Academic projects. If a project is for profit, or any sort of commercial application, the Standard edition is required. Make sure to review the details of the Compiler License Agreement to familiarize yourself with the complete terms and conditions for use. The License File is installed along with the Raspberry Pi Compatible Compiler for LabVIEW VIPM package and can also be downloaded from the Code section of this repository.
 
-Once you downloaded the appropriate edition of the Compiler, simply double click on the VIPM file to launch VIPM and start the LabVIEW installation process. IT IS IMPORTANT THAT YOU SELECT THE CORRECT EDITION FILE, OTHERWISE YOUR LICENSE ACTIVATION WILL FAIL.
+Once you downloaded the appropriate edition of the Compiler, simply double click on the VIPM file to launch VIPM and start the LabVIEW installation process. **IT IS IMPORTANT THAT YOU SELECT THE CORRECT EDITION FILE, OTHERWISE YOUR LICENSE ACTIVATION WILL FAIL.**
 
 Once VIPM completes the installation, a new item on the LabVIEW Tool Menu named Raspberry Pi Compatible Compiler for LabVIEW will be available. This is the main compiler application you will use to compile and download VIs to your Raspberry Pi. More information on all available features of the Raspberry Pi Compatible Compiler GUI is available on the document named Raspberry Pi Compatible Compiler GUI.pdf included in the Code section of this repository. Make sure to go through that document prior to start your own development. The goal for this page is to get your system setup and running, making sure your environment will be ready for development.
 
+**AT THIS POINT, IF YOU HAVEN'T ALREADY DONE SO, PLEASE MAKE SURE TO GO THROUGH THE DOCUMENT NAMED RASPBERRY PI COMPATIBLE COMPILER FOR LABVIEW.PDF LOCATED ON THE SOURCE SECTION OF THIS REPOSITORY**
 
 ### Deploying your First LabVIEW VI to the Raspberry Pi
 
