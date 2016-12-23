@@ -120,6 +120,7 @@ Supported Functions Version 1.0.0.1
     - Dequeue Element
     - Flush Queue
     - Release Queue
+
 - Networking
     - IP to String
     - String To IP
@@ -157,6 +158,7 @@ Supported Functions Version 1.0.0.1
     - Quotient & Remainder
     - Increment
     - Decrement
+
 - String Functions
     - String Length
     - Concatenate Strings
@@ -278,7 +280,7 @@ Supported Functions Version 1.0.0.1
 
 ### Front Panel Controls
 
-- Modern Controls
+# Modern Controls
        - Numeric 
            - Numeric control
            - Numeric indicator
@@ -303,7 +305,7 @@ Supported Functions Version 1.0.0.1
            - Cancel Button
            - Stop Button
 
-        - String & Path
+       - String & Path
            - String Control
            - String Indicator
            - Combo Box
@@ -321,7 +323,7 @@ Supported Functions Version 1.0.0.1
         - Containers
            - Tab Control
 
-- System Controls
+# System Controls
         - Numeric
            - System Numeric
            - System Spin Control
@@ -347,7 +349,7 @@ Supported Functions Version 1.0.0.1
         - Container
            - System Tab Control
 
-- Classic Controls
+# Classic Controls
         - Boolean
            - Square Button
            - Flat Square Button
