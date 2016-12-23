@@ -1,7 +1,86 @@
 # Raspberry Pi Compatible Compiler for LabVIEW
 
-Supported Functions Version 1.0.0.1
-### Block Diagram Functions
+### Introduction
+
+The Raspberry Pi Compatible Compiler for LabVIEW is a product based on LabVIEW (Laboratory Virtual Instrument Engineering Workbench) by National Instruments. LabVIEW is a graphical programming language that uses icons instead of lines of text to create applications. In contrast to text-based programming languages that use instructions to determine the order of program execution, LabVIEW uses dataflow programming. In data flow programming, the flow of data through the nodes on the block diagram determines the execution order of the VIs and functions. VIs, or virtual instruments, are LabVIEW programs that imitate physical instruments. This document assumes basic familiarity with LabVIEW. For more information about LabVIEW, visit www.ni.com/labVIEW. 
+
+The Raspberry Pi Compatible Compiler for LabVIEW is a true compiler product that allows one to compile, deploy and run stand alone, full fledge LabVIEW applications embedded in Raspberry Pi targets. All flavors of official Raspberry Pi (or RasPi for short) single board computer boards released by the Raspberry Pi organization are supported. However, performance differences may be noticed based on which version of Pi is selected and the complexity of the LabVIEW VI downloaded. The Raspberry Pi is a single board computer; therefore, the same performance considerations are valid in the selection of regular computers to run LabVIEW applications. The Raspberry Pi boards that have higher horse power CPUs and more RAM memory will outperform their counterparts with lower end CPUs and less RAM memory. As an example, the Raspberry Pi 2 Model B will outperform its older brother, the Raspberry Pi 1 Model B+. The former includes a 900MHz quad-core Arm Cortex-A7 CPU and 1GB of RAM memory while the latter is powered by a 700MHz single-core ARM11 CPU and 512M of RAM memory.
+Another point that is fundamental to highlight is that the Raspberry Pi Compatible Compiler for LabVIEW requires the RasPi target to have an Ethernet/Wifi port and an IP address for communication with the host development computer for initial download of the compiled VI. Once the download is complete, the RasPi can operate standalone and disconnected from the network. Furthermore, the setup of the RasPi, as it will be seen in a future section, requires the RasPi to have Internet access, so all the correct packages can be installed upon execution of the setup script.
+This requirement doesn’t constraint the use of the compiler with RasPi boards that include an Ethernet port as part of the board. The user is free to elect using any Raspberry Pi, as long as it has Ethernet connectivity. As an example, the user can setup a Raspberry Pi Zero with an Ethernet to USB dongle.
+
+The Raspberry Pi Compatible Compiler for LabVIEW product works in combination with any of the available editions of LabVIEW for Windows; Base, Full, Professional and Home. The oldest version of LabVIEW supported will be LabVIEW 2014. One doesn’t need to have the LabVIEW Application Builder installed on the machine, which allows the use of both the LabVIEW Base and Home editions. The compiler also allows the compilation of full GUIs or Console Application. Refer to the section named Supported Compilation Types for more information on the differences between the two compilation types.
+
+
+### What you Need to Get Started
+
+The list below shows everything you will need in order to get started:
+-	A Raspberry Pi board with Ethernet/Wifi connectivity resources
+-	A SD Card (minimum 8GB) loaded with the image made available at the Code area of this repository (refer to the section named How to Setup the SD Card for more information about this step)
+-	The power supply required by your specific RasPi board. A 5V/2A power supply is a safe bet for all flavors of RasPi
+-	Either a SD Card USB Adapter or some other way to download the image to the SD Card
+-	A Windows development computer running any edition of LabVIEW as described by the previous section
+-	HDMI cable to connect your RasPi to a monitor. One of the cable connectors must be HDMI to be connected to the RasPi, the other connector end can be of a matching type of the monitor input connector.
+-	A regular computer monitor with input connector matching the side of the HDMI cable that is not to be connected to the RasPi
+-	USB keyboard and USB Mouse
+
+### How to Setup the SD Card
+
+The first step in getting your RasPi target ready for the compiler is to get the correct Operating System to the SD Card. This section describes the steps you will need to follow.
+
+1. Go to the Code section of this repository and download the latest Raspberry Pi image
+
+2. Unzip the file to a directory in your computer
+
+3. The next step is to install the Operating System Image to the SD Card. Follow the instructions shown on this link: https://www.raspberrypi.org/documentation/installation/installing-images/windows.md
+
+4. Once the Win32DiskImager utility completes its process, the SD card is ready to be connected to the RasPi board
+
+
+### Setting up The RasPi
+
+Now that the SD Card contains the Operating System, it is time to connect the RasPi. The below shows the steps to be followed to make sure the RasPi target is setup.
+
+1.  Connect the SD Card to the RasPi board’ SD Card slot
+
+2.  Connect the RasPi to the monitor via the HDMI cable
+
+3.  Connect USB keyboard and USB mouse to two USB ports in your RasPi
+
+4.  Plugin the Power Supply to the RasPi connector and to the electrical outlet
+
+5.  Turn on the monitor
+
+6.  Once the RasPi finishes booting, you will be directed to the graphical portion of the Operating System. The first thing to make sure is that an IP address was assigned to your RasPi. The easiest way to do that is by hovering over (not clicking) the network connection icon on the top right corner of the screen. The IP address assigned to your RasPi will popup. Write down the IP address as you will need it to configure your RasPi target on the compiler application
+
+7. Make sure the file system has been expanded on your Pi. In order to extend the file system, open a command terminal and type the following command: sudo raspi-config
+This will open the Raspberry Pi Software Configuration Tool. Select option 1. Expand Filesystem. Reboot the Pi when prompted
+
+8. Once your Pi finishes rebooting; try to ping your Pi's IP from your development machine to make sure the network connectivity is correctly setup
+
+9. That's it! Your Pi is all setup at this point and ready for your first LabVIEW deployment from the Raspberry Pi Compatible Compiler for LabVIEW
+
+
+### Installing the Raspberry Pi Compatible Compiler for LabVIEW
+
+You will see two VI Package Manager (VIPM) files on the same Code section of this repository where you downloaded the Raspberry Pi image. One with a Home suffix and the other with a Standard suffix; the former includes is the Home edition and the latter the Standard Edition. The two editions have no functionality differences, however, the Compiler License Agreement states the Home edition is to be used only for Home/Academic projects. If a project is for profit, or any sort of commercial application, the Standard edition is required. Make sure to review the details of the Compiler License Agreement to familiarize yourself with the complete terms and conditions for use. The License File is installed along with the Raspberry Pi Compatible Compiler for LabVIEW VIPM package and can also be downloaded from the Code section of this repository.
+
+Once you downloaded the appropriate edition of the Compiler, simply double click on the VIPM file to launch VIPM and start the LabVIEW installation process. IT IS IMPORTANT THAT YOU SELECT THE CORRECT EDITION FILE, OTHERWISE YOUR LICENSE ACTIVATION WILL FAIL.
+
+Once VIPM completes the installation, a new item on the LabVIEW Tool Menu named Raspberry Pi Compatible Compiler for LabVIEW will be available. This is the main compiler application you will use to compile and download VIs to your Raspberry Pi. More information on all available features of the Raspberry Pi Compatible Compiler GUI is available on the document named Raspberry Pi Compatible Compiler GUI.pdf included in the Code section of this repository. Make sure to go through that document prior to start your own development. The goal for this page is to get your system setup and running, making sure your environment will be ready for development.
+
+
+### Deploying your First LabVIEW VI to the Raspberry Pi
+
+Once you click on the item named Raspberry Pi Compatible Compiler for LabVIEW on the LabVIEW Tools menu, the Raspberry Pi Compatible Compiler for LabVIEW GUI will launch. Click on its File Menu, then select Examples->Hello World menu items. Under Hello World there will be a single example VI named HelloWorldGUI.vi. Open that example VI and inspect the VI. It is a very simple example VI with the only objective of testing your environment. Once you are comfortable with the example VI functionality, select your Raspberry Pi target from the list of targets and click on the Compile and Download icon to deploy that example VI. Note the message displayed on the Status indicator. If successful, you can switch to your Pi target and run that VI.
+
+At the Raspberry Pi target, navigate to the directory /usr/local/RPiCCLV/. On that directory, you should see a file named HelloWorldGUI.pyzw. To run the VI type the command: sudo ./HelloWorldGUI.pwzy &
+
+Don't forget the "&" character on the command line. This will open the deployed VI's front panel. Click on its run button and you will be able to interact with the deployed VI. 
+
+That's it! If you came this far without a hiccup, your environment is all setup and ready for your creativity. However, make sure to continue on reading through this document to make sure you understand all supported LabVIEW primitives included on this release, as well as the documented exceptions of regular LabVIEW behavior that we weren't able to replicate on the Pi. Also, it is extremely important you also ready through the document named Raspberry Pi Compatible Compiler GUI.pdf included in the Code section of this repository in order to become familiar with all features available on this release of the compiler. 
+
+### Supported Functions Version 1.0.0.1
+## Block Diagram Functions
 - Array
     - Build Array
     - Index Array
