@@ -1,6 +1,6 @@
 # Raspberry Pi Compatible Compiler for LabVIEW
 
-Supported Functions Version 1.0
+Supported Functions Version 1.0.0.1
 ### Block Diagram Functions
 - Array
     - Build Array
@@ -278,7 +278,60 @@ Supported Functions Version 1.0
 
 ### Front Panel Controls
 
-- Array Controls
+- Modern Controls
+       - Numeric 
+           - Numeric control
+           - Numeric indicator
+           - Knob
+           - Dial
+           - Vertical Progress Bar
+           - Vertical Graduated Bar
+           - Horizontal Progress Bar
+           - Horizontal Graduated Bar
+
+       - Boolean
+           - Push Button
+           - Rocker
+           - Vert Rocker
+           - Round LED
+           - Square LED
+           - Horizontal Toggle Switch
+           - Vertical Toggle Switch
+           - Slide Switch
+           - Vertical Slide Switch
+           - Ok Button
+           - Cancel Button
+           - Stop Button
+
+        - String & Path
+           - String Control
+           - String Indicator
+           - Combo Box
+           - File Path Control
+           - File Path Indicator
+
+        - Array & Cluster
+           - Array
+           - Cluster
+
+        - Graph
+           - Waveform Graph
+           - Waveform Chart
+
+        - Containers
+           - Tab Control
+
+- System Controls
+        - Numeric
+           - System Numeric
+           - System Spin Control
+           - System Vertical Slide
+           - System Horizontal Slide
+           - System Vertical Pointer Slide
+           - System Vertical Horizontal Slide
+
+- Classic Controls
+Array Controls
 - Path Controls
 - Radio and Checkbox Controls
 - Free Labels
