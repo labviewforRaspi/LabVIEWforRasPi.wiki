@@ -330,15 +330,66 @@ Supported Functions Version 1.0.0.1
            - System Vertical Pointer Slide
            - System Vertical Horizontal Slide
 
+        - Boolean
+           - System Button
+           - System Cancel Button
+           - System Check Box
+           - System Radio Button
+
+        - String & Path
+           - System String
+           - System Combo Box
+
+        - Ring & Enum
+           - System Ring
+           - System Enum
+
+        - Container
+           - System Tab Control
+
 - Classic Controls
-Array Controls
-- Path Controls
-- Radio and Checkbox Controls
+        - Boolean
+           - Square Button
+           - Flat Square Button
+           - Classic Square LED
+           - Square Light
+           - Classic Checkbox
+           - Round Button
+           - Classic Round LED
+           - Round Light
+           - Square Radio Button
+           - Round Radio Button
+           - Vertical Switch
+           - Horizontal Switch
+           - Classic Vertical Toggle Switch
+           - Classic Horizontal Toggle Switch
+           - Labeled Square Button
+           - Labeled Round Button
+           - Labeled Rectangular Button
+           - Labeled Oblong Button
+           - Rectangular Stop Button
+           - Round Stop Button
+           - LED Button
+           - Square Push Button
+           - Round Push Button
+           - Classic Vertical Slide Switch
+
+       - String & Path
+           - Classic String Control
+           - Classic String Indicator
+           - Simple String
+           - Classic Combo Box
+
+       - Array & Cluster
+           - Classic Array
+           - Classic Cluster
+
+       - Container
+           - Classic Tab Control
+
 - Free Labels
 
 
 ## Current List of Exceptions Between Regular LabVIEW and the RasPi Compiler
 
-- Currently not supporting non-english versions of LabVIEW
-- Time Stamp Front Panel control currently not supported
 - If deployed Cluster on a VI Front Panel is cuttoff, make sure to turn Autosizing off on the source VI Cluster Control
