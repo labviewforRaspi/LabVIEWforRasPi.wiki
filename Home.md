@@ -1,75 +1,205 @@
 # Raspberry Pi Compatible Compiler for LabVIEW
 
-The first few sections show the tentative progress of how the LabVIEW functionality will be incrementally added to each Beta release. The order of the supported functionality included as well as the inclusion or not is subject to change. This shows the current snapshot of our plans.
-
-The last section shows an updated list of exceptions between regular LabVIEW behavior and how the Raspberry Pi Compatible Compiler for LabVIEW behaves when a VI is compiled down to the RasPi target.
-
-## Beta 2 Release
-
+Supported Functions Version 1.0
 ### Block Diagram Functions
+- Array
+    - Build Array
+    - Index Array
+    - Array Size
+    - Initialize Array
+    - Array Subset
+    - Array Max & Min
+    - Reshape Array
+    - Sort Array
+    - Search Array
+    - Split Array
+    - Reverse Array
+    - Rotate Array
+    - Interleave Arrays
+    - Decimate Array
+    - Transpose Array
+    - Delete From Array
+    - Replace Array Subset
+    - Add Array Elements
+    - Multiply Array Elements
+    - Threshold 1D Array
+    - Interpolate 1D Array
+- Boolean
+    - And
+    - Or
+    - Xor
+    - Not
+    - Nand
+    - Nor
+    - Nxor
+    - Implies
+    - And array elements
+    - Or array elements
+    - Number to Boolean array
+    - Boolean to 0,1
+- Cluster
+    - Unbundle By Name
+    - Unbundle
+    - Bundle By Name
+    - Bundle
+- Comparison
+    - Equals
+    - Not Equals
+    - Greater Than
+    - Greater Than Or Equal
+    - Less Than
+    - Less Than Or Equal
+    - Equal to Zero
+    - Not Equal to Zero
+    - Greater Than Zero
+    - Greater Than Or Equal To Zero
+    - Less Than Zero
+    - Less Than Or Equal To Zero
+    - Max & Min
+    - Select
+    - Empty Array
+    - Empty String
+    - Not A Number
+    - In Range And Coerce
+    - Lexical Class
+- Dialog & User Interface
+    - One Button Dialog
+    - Two Button Dialog
+    - Clear Errors
+    - Merge Errors
+    - Simple Error Handler
+    - Wait For Front Panel Activity
+- Math Functions
+    - Hyperbolic Functions
+        - Hyperbolic sine
+        - Hyperbolic cosine
+        - Hyperbolic tangent
+        - Arc Hyperbolic sine
+        - Arc Hyperbolic cosine
+        - Arc Hyperbolic tangent
+        - Hyperbolic secant
+        - Arc Hyperbolic_secant
+        - Hyperbolic cosecant
+        - Arc Hyperbolic_cosecant
+        - Hyperbolic cotangent
+        - Arc Hyperbolic cotangent
+    - Exponential Functions
+        - Exp
+        - Exp minus 1
+        - Power of 2
+        - Power of X
+        - Ln
+        - Log10
+        - Log2
+    - Probability & Statistics
+        - Mean
+        - Std Deviation and Variance
+        - Median
+        - RMS
+- Queue Functions
+    - Obtain Queue
+    - Enqueue Element
+    - Enqueue Element At Opposite End
+    - Lossy Enqueue Element
+    - Dequeue Element
+    - Flush Queue
+    - Release Queue
+- Networking
+    - IP to String
+    - String To IP
+    - UDP Functions
+        - UDP Open
+        - UDP Multicast Open
+        - UDP Multicast Read Open
+        - UDP Multicast Write Open
+        - UDP Multicast ReadWrite Open
+        - UDP Read
+        - UDP Write
+        - UDP Close
+    - TCP Functions
+        - TCP Open
+        - TCP Close
+        - TCP Read
+        - TCP Write
+        - TCP Create Listener
+        - TCP Wait On Listener
+- Numeric
+    - Add
+    - Subtract
+    - Multiply
+    - Divide
+    - Abs
+    - Round
+    - Round plus infinity
+    - Round minus infinity
+    - SquareRoot
+    - Square
+    - Negate
+    - Reciprocal
+    - Sign
+    - Random
+    - Quotient & Remainder
+    - Increment
+    - Decrement
+- String Functions
+    - String Length
+    - Concatenate Strings
+    - String Subset
+    - Replace Substring
+    - Trim Whitespace
+    - To Upper Case
+    - To Lower Case
+    - Array To Spreadsheet String
+    - Spreadsheet String To Array
+    - Match Pattern
+    - Search And Replace String
+    - Format Into String
+    - Scan From String
+    - Path/Array/String Conversion
+        - String To Byte Array
+        - Byte Array To String
+        - Path To Array Of Strings
+        - Array Of Strings To Path
+        - Path To String
+        - String To Path
+    - Number/String Conversion
+        - Number To Decimal String
+        - Number To Hex String
+        - Number To Octal String
+        - Number To Fractional String
+        - Number To Exp String
+        - Format Value
+        - Decimal String To Number
+        - Hexadecimal String To Number
+        - Octal String To Number
+        - Fractional String To Number
+- File I/O
+    - Build Path
+    - Strip Path
+    - Read From Text File
+    - Write To Text File
+    - Open File
+    - Close File
+    - Advanced File Functions
+        - Get File Position
+        - Get File Size
+        - Set File Size
+        - Set Fil ePosition
+        - Move File
+        - Copy File
+        - Delete File
+        - Create Folder
+        - List Folder
+        - Refnum To Path
+        - Path Type
 
-- String to Path Primitives
-- File I/O Primitives
-- Loop Shift Registers
-- Array primitives
 
 ### Front Panel Controls
 
 - Array Controls
 - Path Controls
-- Radio and Checkbox Conrols
+- Radio and Checkbox Controls
 - Free Labels
-
-## Beta 3 Release
-
-### Block Diagram Functions
-
-- Flat Clusters
-- String to Path Array
-
-### Front Panel Controls
-
-- Flat Cluster Controls
-- Progress Bar Controls
-
-## Beta 4 Release
-
-### Block Diagram Functions
-
-- Nested Data Structure: Nested Clusters, Array of Clusters; Cluster of Arrays; etc
-- Local Variables
-- Parallel Loops
-- Queues
-- Serial VIs
-- Diagram Disable
-
-### Front Panel Controls
-
-- Nested Clusters
-
-## Beta 5 Release
-
-### Block Diagram Functions
-
-- FTP
-- UDP
-- Raspberry Pi GPIO Connector APIs
-- Error Handling
-
-
-## Functions Not Present on Beta Release that Will Make to Version 1.0
-
-This section shows the functionality that will not be included in a Beta release but will be present on version 1.0 of the compiler.
-
-### Block Diagram Functions
-
-- subVIs
-
-
-### Front Panel Controls
-
-- Graphs
-- Charts
 
 
 ## Current List of Exceptions Between Regular LabVIEW and the RasPi Compiler
