@@ -474,8 +474,11 @@ That's it! If you came this far without a hiccup, your environment is all setup 
 
 - Free Labels
 
-
 ## Current List of Exceptions Between Regular LabVIEW and the RasPi Compiler
 
 - If deployed Cluster on a VI Front Panel is cuttoff, make sure to turn Autosizing off on the source VI Cluster Control
 - The Multicast LabVIEW primitives included in this release only work for the Raspberry Pi 2
+
+## Support
+
+Support inquiries can be made at our support forum https://www.tsxperts.com/forums/forum/raspberrypiforlabviewforum/raspberry-pi-compatible-compiler-for-labview-support-forum/ (recommended) or through the following e-mail address: lvforpisupport@tsxperts.com.
