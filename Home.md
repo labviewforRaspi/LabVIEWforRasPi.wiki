@@ -59,6 +59,9 @@ This will open the Raspberry Pi Software Configuration Tool. Select option 1. Ex
 
 9. That's it! Your Pi is all setup at this point and ready for your first LabVIEW deployment from the Raspberry Pi Compatible Compiler for LabVIEW
 
+**IMPORTANT 1: WE HAVE MADE SURE A GIVEN LINUX DISTRIBUTION AND CORRESPONDING SUPPORT PACKAGES WORKS WITH THE COMPILER. THAT'S WHY WE HAVE MADE AVAILABLE THE FULL IMAGE FOR DOWNLOAD. THEREFORE, WE WILL NOT SUPPORT ISSUES THAT MAY ARISE IN CASE YOU DECIDE TO UPDATE YOUR PI'S OPERATING SYSTEM.**
+
+**IMPORTANT 2: PLEASE MAKE SURE YOU CHANGE THE PASSWORD OF YOUR PI ONCE YOU FINISH THIS PORTION OF THE SETUP. THIS OBVIOUSLY WON'T AFFECT THE FUNCTIONALITY OF THE COMPILER, HOWEVER, YOU WANT TO MAKE SURE YOU DON'T MAKE YOUR NETWORK VULNERABLE TO A POTENTIAL CYBER THREAT BY LEAVING THE KNOWN PUBLIC PI ACCOUNT PASSWORD ON YOUR PI.**
 
 ### Installing the Raspberry Pi Compatible Compiler for LabVIEW
 
@@ -205,10 +208,10 @@ That's it! If you came this far without a hiccup, your environment is all setup 
     - String To IP
     - UDP Functions
         - UDP Open
-        - UDP Multicast Open
-        - UDP Multicast Read Open
-        - UDP Multicast Write Open
-        - UDP Multicast ReadWrite Open
+        - UDP Multicast Open (this will only work for the Pi 2 for this release)
+        - UDP Multicast Read Open (this will only work for the Pi 2 for this release)
+        - UDP Multicast Write Open (this will only work for the Pi 2 for this release)
+        - UDP Multicast ReadWrite Open (this will only work for the Pi 2 for this release)
         - UDP Read
         - UDP Write
         - UDP Close
@@ -474,3 +477,4 @@ That's it! If you came this far without a hiccup, your environment is all setup 
 ## Current List of Exceptions Between Regular LabVIEW and the RasPi Compiler
 
 - If deployed Cluster on a VI Front Panel is cuttoff, make sure to turn Autosizing off on the source VI Cluster Control
+- The Multicast LabVIEW primitives included in this release only work for the Raspberry Pi 2
