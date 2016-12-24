@@ -65,6 +65,8 @@ This will open the Raspberry Pi Software Configuration Tool. Select option 1. Ex
 
 ### Installing the Raspberry Pi Compatible Compiler for LabVIEW
 
+**A NOTE TO LABVIEW 2016 USERS: MAKE SURE YOU ARE USING THE LATEST VERSION OF VI PACKAGE MANAGER (2016 SP1), OTHERWISE THE COMPILER WILL NOT PROPERLY INSTALL ON YOUR LABVIEW 2016.**
+
 You will see two VI Package Manager (VIPM) files on the same Code section of this repository where you downloaded the Raspberry Pi image. One with a Home suffix and the other with a Standard suffix; the former includes is the Home edition and the latter the Standard Edition. The two editions have no functionality differences, however, the Compiler License Agreement states the Home edition is to be used only for Home/Academic projects. If a project is for profit, or any sort of commercial application, the Standard edition is required. Make sure to review the details of the Compiler License Agreement to familiarize yourself with the complete terms and conditions for use. The License File is installed along with the Raspberry Pi Compatible Compiler for LabVIEW VIPM package and can also be downloaded from the Code section of this repository.
 
 Once you downloaded the appropriate edition of the Compiler, simply double click on the VIPM file to launch VIPM and start the LabVIEW installation process. **IT IS IMPORTANT THAT YOU SELECT THE CORRECT EDITION FILE, OTHERWISE YOUR LICENSE ACTIVATION WILL FAIL.**
