@@ -75,6 +75,10 @@ Once VIPM completes the installation, a new item on the LabVIEW Tool Menu named 
 
 **AT THIS POINT, IF YOU HAVEN'T ALREADY DONE SO, PLEASE MAKE SURE TO GO THROUGH THE DOCUMENT NAMED RASPBERRY PI COMPATIBLE COMPILER FOR LABVIEW.PDF LOCATED ON THE SOURCE SECTION OF THIS REPOSITORY**
 
+As a reminder, as listed in the License Agreement document, each license is single user. What that means is that it is good for a single developer. However, the same developer can activate the Compiler in three machines, as long as it is for this same user.
+
+**KNOWN ISSUE WITH THE VIPM INSTALLATION: APPARENTLY THERE IS A BUG AT VIPM (THE TOOL BY OUR FRIENDS AT JKI THAT WAS USED TO CREATE THE FINAL RELEASE PACKAGES) THAT PREVENTS DEACTIVATION OF AN INSTALLED LICENSE. WE ARE WORKING WITH JKI TO ADDRESS THE ISSUE AS SOON AS POSSIBLE. BUT WE FELT IT WOULD NOT BE WORTH TO DELAY THE RELEASE BECAUSE OF IT. FOR THE TIME BEING, IF YOU NEED TO UNINSTALL A LICENSE ON A MACHINE, SEND US A NOTE AND WE WILL BE HAPPY TO DO IT FOR YOU DIRECTLY ON OUR LICENSING SERVER.**
+
 ### Deploying your First LabVIEW VI to the Raspberry Pi
 
 Once you click on the item named Raspberry Pi Compatible Compiler for LabVIEW on the LabVIEW Tools menu, the Raspberry Pi Compatible Compiler for LabVIEW GUI will launch. Click on its File Menu, then select Examples->Hello World menu items. Under Hello World there will be a single example VI named HelloWorldGUI.vi. Open that example VI and inspect the VI. It is a very simple example VI with the only objective of testing your environment. Once you are comfortable with the example VI functionality, select your Raspberry Pi target from the list of targets and click on the Compile and Download icon to deploy that example VI. Note the message displayed on the Status indicator. If successful, you can switch to your Pi target and run that VI.
