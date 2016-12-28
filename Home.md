@@ -83,7 +83,7 @@ As a reminder, as listed in the License Agreement document, each license is sing
 
 Once you click on the item named Raspberry Pi Compatible Compiler for LabVIEW on the LabVIEW Tools menu, the Raspberry Pi Compatible Compiler for LabVIEW GUI will launch. Click on its File Menu, then select Examples->Hello World menu items. Under Hello World there will be a single example VI named HelloWorldGUI.vi. Open that example VI and inspect the VI. It is a very simple example VI with the only objective of testing your environment. Once you are comfortable with the example VI functionality, select your Raspberry Pi target from the list of targets and click on the Compile and Download icon to deploy that example VI. Note the message displayed on the Status indicator. If successful, you can switch to your Pi target and run that VI.
 
-At the Raspberry Pi target, navigate to the directory /usr/local/RPiCCLV/. On that directory, you should see a file named HelloWorldGUI.pyzw. To run the VI type the command: sudo ./HelloWorldGUI.pwzy &
+At the Raspberry Pi target, navigate to the directory /usr/local/RPiCCLV/. On that directory, you should see a file named HelloWorldGUI.pyzw. To run the VI type the command: sudo ./HelloWorldGUI.pywz &
 
 Don't forget the "&" character on the command line. This will open the deployed VI's front panel. Click on its run button and you will be able to interact with the deployed VI. 
 
