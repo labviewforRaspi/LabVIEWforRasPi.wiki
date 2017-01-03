@@ -488,6 +488,7 @@ That's it! If you came this far without a hiccup, your environment is all setup 
 
 - If deployed Cluster on a VI Front Panel is cuttoff, make sure to turn Autosizing off on the source VI Cluster Control
 - The Multicast LabVIEW primitives included in this release only work for the Raspberry Pi 2
+- Waveform Graph and Chart currently supports a single plot. Including support for multiple plots is part of the roadmap and will become available at a later release
 
 ## Support
 
