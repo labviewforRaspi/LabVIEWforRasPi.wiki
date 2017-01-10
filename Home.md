@@ -78,7 +78,6 @@ Once VIPM completes the installation, a new item on the LabVIEW Tool Menu named 
 
 As a reminder, as listed in the License Agreement document, each license is single user. What that means is that it is good for a single developer. However, the same developer can activate the Compiler in three machines, as long as it is for this same user.
 
-**KNOWN ISSUE WITH THE VIPM INSTALLATION: Apparently there is a bug at VIPM (The tool by our friends at JKI that was used to create the final release packages) that prevents deactivation of an installed license. We are currently working with JKI to address the issue as soon as possible. But we felt it would not be worth to delay the release because of it. For the time being, if you need to deactivate a license on a machine, send us a note and we will be happy to do it for you directly on our license server. You will only need to deactivate a license if you are moving the license from this machine to another one. Otherwise you will never need to be bothered by this.**
 
 ### Deploying your First LabVIEW VI to the Raspberry Pi
 
