@@ -91,7 +91,7 @@ Don't forget the "&" character on the command line. This will open the deployed 
 
 That's it! If you came this far without a hiccup, your environment is all setup and ready for your creativity. However, make sure to continue on reading through this document to make sure you understand all supported LabVIEW primitives included on this release, as well as the documented exceptions of regular LabVIEW behavior that we weren't able to replicate on the Pi. Also, it is extremely important you also ready through the document named Raspberry Pi Compatible Compiler GUI.pdf included in the Code section of this repository in order to become familiar with all features available on this release of the compiler. 
 
-### Supported Functions Version 1.0.0.1
+### Supported Functions Version 1.0.0.10
 ## Block Diagram Functions
 - Array
     - Build Array
@@ -249,6 +249,34 @@ That's it! If you came this far without a hiccup, your environment is all setup 
     - Quotient & Remainder
     - Increment
     - Decrement
+    - Conversion
+        - To Extended Precision Float
+        - To Double Precision Float
+        - To Single Precision Float
+        - To Quad Integer
+        - To Long Integer
+        - To Word Integer
+        - To Byte Integer
+        - To Unsigned Quad Integer
+        - To Unsigned Long Integer
+        - To Unsigned Word Integer
+        - To Unsigned Byte Integer
+        - String to Byte Array
+        - Byte Array to String
+        - To Time Stamp
+     - Data Manipulation
+        - Type Cast
+        - Flatten to String (this primitive is not showing on the Compiler custom palette due to a VIP bug, however you can pull it from the regular LabVIEW Data Manipulation palette)
+        - Unflatten from String (this primitive is not showing on the Compiler custom palette due to a VIP bug, however you can pull it from the regular LabVIEW Data Manipulation palette)
+        - Mantissa and Expoent
+        - Rotate Left with Carry 
+        - Rotate Right with Carry
+        - Logical Shift
+        - Rotate
+        - Split Number
+        - Join Numbers
+        - Swap Bytes
+        - Swap Words
 
 - String Functions
     - String Length
@@ -308,6 +336,8 @@ That's it! If you came this far without a hiccup, your environment is all setup 
     - Wait
     - Wait Until Next Ms Multiple
     - Get Date Time String
+    - Get Date Time in Seconds
+    - Date Time to Seconds
     - Format Date Time String
     - Seconds To Date Time
 - VISA Functions
