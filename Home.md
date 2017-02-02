@@ -91,6 +91,18 @@ Don't forget the "&" character on the command line. This will open the deployed 
 
 That's it! If you came this far without a hiccup, your environment is all setup and ready for your creativity. However, make sure to continue on reading through this document to make sure you understand all supported LabVIEW primitives included on this release, as well as the documented exceptions of regular LabVIEW behavior that we weren't able to replicate on the Pi. Also, it is extremely important you also ready through the document named Raspberry Pi Compatible Compiler GUI.pdf included in the Code section of this repository in order to become familiar with all features available on this release of the compiler. 
 
+### Configuring Properties of the Deployed VI Front Panel
+
+Once the LabVIEW has been successfully compiled and downloaded to the Raspberry Pi target, it is possible to tweak a few properties of the LabVIEW front panel. By clicking at File->Save menu item on the deployed LabVIEW front panel VI, a configuration file of the same name as the deployed VI and extension .cfg is created in the same directory where the deployed VI resides.
+
+One can edit the currently supported parameters from that file to change the look at feel of the deployed front panel. Currently, the only supported parameters are the front panel size and position. By typing sudo nano VIname.cfg, where VIName is the name of your deployed VI, the Nano text editor will open and show the following general format:
+
+[front panel]
+size = Y x Z
+position = X
+
+One can freely change these parameters and notice the front panel changes as a result of such modifications.
+
 ### Supported Functions Version 1.0.0.10
 ## Block Diagram Functions
 - Array
