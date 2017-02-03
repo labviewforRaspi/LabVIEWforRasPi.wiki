@@ -529,7 +529,7 @@ One can freely change these parameters and notice the front panel changes as a r
 - If deployed Cluster on a VI Front Panel is cuttoff, make sure to turn Autosizing off on the source VI Cluster Control
 - The Multicast LabVIEW primitives included in this release only work for the Raspberry Pi 2
 - Waveform Graph and Chart currently supports a single plot. Including support for multiple plots is part of the roadmap and will become available at a later release
-- Shift register are giving us some grieve at the moment. They should be supported shortly
+- Shift register arrays are giving us some grieve at the moment. For the time being, restrict the use of SRs for non-array elements
 
 ## Support
 
