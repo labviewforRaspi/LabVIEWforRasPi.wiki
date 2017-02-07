@@ -529,8 +529,9 @@ One can freely change these parameters and notice the front panel changes as a r
 - If deployed Cluster on a VI Front Panel is cuttoff, make sure to turn Autosizing off on the source VI Cluster Control
 - The Multicast LabVIEW primitives included in this release only work for the Raspberry Pi 2
 - Waveform Graph and Chart currently supports a single plot. Including support for multiple plots is part of the roadmap and will become available at a later release
-- Shift register arrays are giving us some grieve at the moment. For the time being, restrict the use of SRs for non-array elements
+- Build Array and Shift Registers: There is currently an issue with um-branched output of the build array function if routed to a SR. The temporary workaround is to branch the output. Either to an indicator or another innocuous array function like an Index Array. 
 - No front panel custom controls
+- Decimal Number to String Function doesn't currently work with input arrays. As a workaround, wrap it around with a FOR loop so the input of the function is back as a scalar number. Index the input array and the output string so it creates the output string array
 
 ## Support
 
