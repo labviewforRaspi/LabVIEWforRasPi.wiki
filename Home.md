@@ -532,6 +532,8 @@ One can freely change these parameters and notice the front panel changes as a r
 - Build Array and Shift Registers: There is currently an issue with um-branched output of the build array function if routed to a SR. The temporary workaround is to branch the output. Either to an indicator or another innocuous array function like an Index Array. 
 - No front panel custom controls
 - Decimal Number to String Function doesn't currently work with input arrays. As a workaround, wrap it around with a FOR loop so the input of the function is back as a scalar number. Index the input array and the output string so it creates the output string array
+- The front panel objects have limited properties that can be changed at the moment. Stay away from enabling extra visible items, especially the ones that draw new pictures (scrollbar, numeric display, etc) on the front panel
+- Graphs/Charts are single plot for the time being 
 
 ## Support
 
