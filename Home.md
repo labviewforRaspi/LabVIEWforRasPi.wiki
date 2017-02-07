@@ -10,6 +10,8 @@ This requirement doesn’t constraint the use of the compiler with RasPi boards 
 
 The Raspberry Pi Compatible Compiler for LabVIEW product works in combination with any of the available editions of LabVIEW for Windows; Base, Full, Professional and Home. The oldest version of LabVIEW supported will be LabVIEW 2014. One doesn’t need to have the LabVIEW Application Builder installed on the machine, which allows the use of both the LabVIEW Base and Home editions. The compiler also allows the compilation of full GUIs or Console Application. Refer to the section named Supported Compilation Types for more information on the differences between the two compilation types.
 
+**Refer to the bottom of this document for a list of known Exceptions/Issues with the Compiler**
+
 
 ### What you Need to Get Started
 
