@@ -17,26 +17,11 @@ The Raspberry Pi Compatible Compiler for LabVIEW product works in combination wi
 
 The list below shows everything you will need in order to get started:
 -	A Raspberry Pi board with Ethernet/Wifi connectivity resources
--	A SD Card (minimum 8GB) loaded with the image made available at the Code area of this repository (refer to the section named How to Setup the SD Card for more information about this step)
 -	The power supply required by your specific RasPi board. A 5V/2A power supply is a safe bet for all flavors of RasPi
--	Either a SD Card USB Adapter or some other way to download the image to the SD Card
 -	A Windows development computer running any edition of LabVIEW as described by the previous section
 -	HDMI cable to connect your RasPi to a monitor. One of the cable connectors must be HDMI to be connected to the RasPi, the other connector end can be of a matching type of the monitor input connector.
 -	A regular computer monitor with input connector matching the side of the HDMI cable that is not to be connected to the RasPi
 -	USB keyboard and USB Mouse
-
-### How to Setup the SD Card
-
-The first step in getting your RasPi target ready for the compiler is to get the correct Operating System to the SD Card. This section describes the steps you will need to follow.
-
-1. Download the latest Raspberry Pi image from this [Google Drive link](https://drive.google.com/drive/folders/0B7DdMz7ZefcwMjlzVlM3OGxJVWs?usp=sharing). Even though the official Raspberry Pi PIXEL Operating System is maintained untouched in that image, all the necessary support packages have been installed and properly configured so your Raspberry Pi is ready to receive compiled LabVIEW code. We will not provide support if you decide to update your Pi's operating system via sudo update. We will do our best to release updated images as the Raspberry Pi organization updates the released OS.
-
-2. Unzip the file to a directory in your computer
-
-3. The next step is to install the Operating System Image to the SD Card. Follow the instructions shown on this link: https://www.raspberrypi.org/documentation/installation/installing-images/windows.md
-
-4. Once the Win32DiskImager utility completes its process, the SD card is ready to be connected to the RasPi board
-
 
 ### Setting up The RasPi
 
@@ -61,9 +46,7 @@ This will open the Raspberry Pi Software Configuration Tool. Select option 1. Ex
 
 9. That's it! Your Pi is all setup at this point and ready for your first LabVIEW deployment from the Raspberry Pi Compatible Compiler for LabVIEW
 
-**IMPORTANT 1: WE HAVE MADE SURE A GIVEN LINUX DISTRIBUTION AND CORRESPONDING SUPPORT PACKAGES WORKS WITH THE COMPILER. THAT'S WHY WE HAVE MADE AVAILABLE THE FULL IMAGE FOR DOWNLOAD. THEREFORE, WE WILL NOT SUPPORT ISSUES THAT MAY ARISE IN CASE YOU DECIDE TO UPDATE YOUR PI'S OPERATING SYSTEM.**
-
-**IMPORTANT 2: PLEASE MAKE SURE YOU CHANGE THE PASSWORD OF YOUR PI ONCE YOU FINISH THIS PORTION OF THE SETUP. THIS OBVIOUSLY WON'T AFFECT THE FUNCTIONALITY OF THE COMPILER, HOWEVER, YOU WANT TO MAKE SURE YOU DON'T MAKE YOUR NETWORK VULNERABLE TO A POTENTIAL CYBER THREAT BY LEAVING THE KNOWN PUBLIC PI ACCOUNT PASSWORD ON YOUR PI.**
+**IMPORTANT 1: PLEASE MAKE SURE YOU CHANGE THE PASSWORD OF YOUR PI ONCE YOU FINISH THIS PORTION OF THE SETUP. THIS OBVIOUSLY WON'T AFFECT THE FUNCTIONALITY OF THE COMPILER, HOWEVER, YOU WANT TO MAKE SURE YOU DON'T MAKE YOUR NETWORK VULNERABLE TO A POTENTIAL CYBER THREAT BY LEAVING THE KNOWN PUBLIC PI ACCOUNT PASSWORD ON YOUR PI.**
 
 ### Installing the Raspberry Pi Compatible Compiler for LabVIEW
 
